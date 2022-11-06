@@ -6,6 +6,6 @@
 6. More critter names (always)
 7. Graphical updates including animations for the critters
 8. More critters!
-6. Increase odds of new creatures based on how many adoptions you've done
-6. Sick critters?
-7. More activities for the phone?
+9. Increase odds of new creatures based on how many adoptions you've done
+10. Sick critters?
+11. More activities for the phone?
